@@ -2,12 +2,15 @@
 
 A Java 17+ JavaFX point-of-sale prototype for a supermarket. It uses SQLite through JDBC, seeds a 100-item Philippine grocery catalog, supports manual item ID entry, decodes barcode image files, and prints checkout receipts.
 
+For a full user and technical guide, see [DOCUMENTATION.md](DOCUMENTATION.md).
+
 ## Project Structure
 
 ```text
 supermarket-pos/
 ├── pom.xml
 ├── README.md
+├── DOCUMENTATION.md
 └── src/
     └── main/
         ├── java/com/example/supermarketpos/
@@ -20,6 +23,7 @@ supermarket-pos/
         │   ├── TransactionLine.java
         │   └── TransactionSummary.java
         └── resources/
+            ├── delta-logo.png
             └── styles.css
 ```
 
